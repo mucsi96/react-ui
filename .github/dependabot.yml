@@ -6,7 +6,7 @@ multi-ecosystem-groups:
     schedule:
       interval: weekly
       day: monday
-      time: "06:00"
+      time: '06:00'
       timezone: Europe/Budapest
     labels: [dependencies]
     commit-message:
@@ -16,10 +16,10 @@ multi-ecosystem-groups:
 updates:
   - package-ecosystem: npm
     directory: /
-    patterns: ["*"]
+    patterns: ['*']
     multi-ecosystem-group: all-dependencies
     versioning-strategy: increase
   - package-ecosystem: github-actions
     directory: /
-    patterns: ["*"]
+    patterns: ['*']
     multi-ecosystem-group: all-dependencies
